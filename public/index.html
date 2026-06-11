@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#8191a4" />
+    <meta name="description" content="Gorgeous new and pre-loved jewellery, quality made and of a timeless style." />
+    <title>Pickwick Jewellers - Shop Online Now!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'pw-slate': '#8191a4',
+              'pw-dark': '#2c2c2c',
+              'pw-gold': '#b8972e',
+              'pw-cream': '#f7f4f0',
+              'pw-light': '#e8e4df',
+            },
+            fontFamily: {
+              'display': ['Cormorant Garamond', 'serif'],
+              'body': ['Jost', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      * { font-family: 'Jost', sans-serif; }
+      .font-display { font-family: 'Cormorant Garamond', serif; }
+      .scrollbar-hide::-webkit-scrollbar { display: none; }
+      .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
